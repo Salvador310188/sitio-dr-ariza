@@ -121,6 +121,7 @@ img{max-width:100%;height:auto}
 .tipo h3{margin:8px 0 4px;font-size:26px}.tipo .dur{font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mid);margin-bottom:14px}
 .tipo p{color:var(--mid);font-size:17px;margin:0 0 18px;flex:1}
 .tipo .pr{font-size:30px;font-style:italic;margin-bottom:16px}.tipo .pr .usd{font-size:15px;font-style:normal;color:var(--mid);font-family:Inter,sans-serif;letter-spacing:.04em}
+.tipos.otras .tipo h3{font-size:23px}
 @media (max-width:900px){.tipos{grid-template-columns:1fr}}
 .faq{max-width:760px;margin-top:40px}
 .faq details{border-top:1px solid var(--line);padding:4px 0}.faq details:last-child{border-bottom:1px solid var(--line)}
