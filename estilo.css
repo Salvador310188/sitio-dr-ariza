@@ -4,6 +4,7 @@
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .k{font-family:Inter,sans-serif;font-weight:400;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mid)}
+.aviso{margin-top:28px;max-width:720px;border:1.5px solid var(--brass);border-left:6px solid var(--brass);background:var(--paper);padding:18px 22px}.aviso .k{color:var(--brass);margin-bottom:6px}.aviso p{margin:0;font-size:19px;color:var(--ink)}.aviso b{font-weight:700;color:var(--wine)}
 .rule{width:44px;height:1px;background:var(--brass);margin:18px 0}.rule.c{margin:18px auto}
 nav{position:sticky;top:0;z-index:10;background:rgba(243,237,225,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 nav .in{max-width:1180px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
