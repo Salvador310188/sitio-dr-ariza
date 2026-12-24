@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Consentimiento informado para tratamiento psiquiátrico y teleconsulta. Se completa en pantalla, se acepta con un clic y se descarga en PDF."><link rel="canonical" href="https://drariza.com.ar/consentimiento.html"><link rel="icon" type="image/png" href="recursos/logo.png"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#f3ede1">
+<meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:url" content="https://drariza.com.ar/consentimiento.html"><meta property="og:title" content="Consentimiento informado · Dr. Afit Salvador Ariza Mendoza"><meta property="og:image" content="https://drariza.com.ar/recursos/retrato.jpg"><meta property="og:locale" content="es_AR">
+<title>Consentimiento informado · Dr. Afit Salvador Ariza Mendoza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.ci{max-width:860px;margin:0 auto;padding:64px 28px 96px}
+.tabs{display:flex;gap:0;border:1px solid var(--line);margin:34px 0 0}
+.tabs button{flex:1;background:none;border:0;border-right:1px solid var(--line);padding:16px;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;color:var(--mid)}
+.tabs button:last-child{border-right:0}.tabs button.on{background:var(--ink);color:var(--paper)}
+.doc{background:#fff;border:1px solid var(--line);padding:56px 60px;margin-top:28px;font-size:17px;line-height:1.5}
+.doc .hd{text-align:center;border-bottom:1px solid var(--ink);padding-bottom:18px;margin-bottom:26px}
+.doc .hd .n{font-style:italic;font-size:24px}.doc .hd .s{font-family:Inter,sans-serif;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--mid);margin-top:4px}
+.doc h2{font-size:22px;margin:0 0 18px;text-align:center;font-style:normal;letter-spacing:.04em}
+.doc h3{font-size:17px;font-weight:600;font-style:normal;margin:22px 0 6px;font-family:Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:var(--mid)}
+.doc p{margin:0 0 10px}.doc ol,.doc ul{margin:0 0 10px;padding-left:22px}.doc li{margin-bottom:4px}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:8px 0 6px}
+.f label{display:block;font-family:Inter,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);margin-bottom:4px}
+.f input,.f select{width:100%;border:0;border-bottom:1px solid var(--ink);background:transparent;font-family:"Cormorant Garamond",serif;font-size:18px;padding:6px 2px;color:var(--ink)}
+.f input:focus{outline:none;border-bottom-color:var(--navy)}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0}.chk input{margin-top:5px;width:16px;height:16px}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:34px}
+.pad{border:1px solid var(--ink);background:#fff;height:150px;position:relative;touch-action:none}
+.pad canvas{width:100%;height:100%;display:block}
+.pad .cl{position:absolute;right:8px;top:6px;font-family:Inter,sans-serif;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);background:none;border:0;cursor:pointer}
+.sig .cap{text-align:center;font-family:Inter,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);margin-top:8px}
+.sig img.firmaDr{height:110px;display:block;margin:0 auto}
+.legal{font-size:14px;color:var(--mid);margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hidden{display:none}
+@media print{nav,footer,.tabs,.acts,.page-head,.pad .cl,.noprint{display:none!important}body{background:#fff}.ci{padding:0;max-width:none}.doc{border:0;padding:0;margin:0}.f input{border-bottom:1px solid #000}}
+@media (max-width:700px){.doc{padding:32px 22px}.f,.sig{grid-template-columns:1fr}}
+.intro{font-size:18px;line-height:2}.inl{border:0;border-bottom:1px solid var(--ink);background:transparent;font-family:"Cormorant Garamond",serif;font-size:18px;padding:2px 4px;color:var(--ink)}.inl:focus{outline:none;border-bottom-color:var(--navy)}
+.stamp{margin-top:26px;padding:14px 18px;border:1px solid var(--ink);font-family:Inter,sans-serif;font-size:11px;letter-spacing:.08em;color:var(--ink);background:var(--paper2)}
+.doc.locked input,.doc.locked .inl{border-bottom-color:transparent;pointer-events:none}.doc.locked .pad .cl{display:none}
+</style></head><body>
+<div class="sos"><a href="tel:107"><b>Urgencias · SAME 107</b></a><span class="sep">·</span><a href="tel:135"><b>Línea de Atención al Suicida 135</b> <small>(CABA y GBA)</small></a><span class="sep">·</span><a href="tel:08003451435">0800-345-1435 <small>(todo el país)</small></a><span class="sep">·</span><a href="guias/lineas-de-atencion.html" class="more">Todas las líneas</a></div>
+<a class="skip" href="#main">Ir al contenido</a>
+<nav aria-label="Principal"><div class="in"><a class="brand" href="index.html"><img src="recursos/logo.png" alt="" class="logo">Dr. Afit Salvador Ariza Mendoza</a><ul id="menu"><li><a href="index.html">Inicio</a></li><li><a href="psicoeducacion.html">Psicoeducación</a></li><li><a href="guias.html">Guías</a></li><li><a href="pacientes.html">Pacientes</a></li><li><a href="consentimiento.html" class="cur" aria-current="page">Consentimiento</a></li></ul><a class="btn" href="https://crontu.com.ar/consultorio-de-psiquiatria-y-psicoterapia" target="_blank" rel="noopener">Solicitar turno</a><button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button></div></nav>
+<main id="main">
+
+<div class="ci">
+<div class="page-head" style="padding:0 0 10px"><div class="k">Documentos</div><h1>Consentimiento informado</h1><div class="rule"></div>
+<p style="max-width:680px;font-size:19px"><b>Este documento se completa desde su computadora, tablet o teléfono. No es necesario imprimirlo.</b> Escriba sus datos directamente sobre el texto, léalo, marque las casillas y pulse <b>Acepto y firmo</b>. Puede firmar con el dedo o el mouse, o aceptar solo con el clic: el sistema registra fecha y hora. Luego descargue el PDF y envíelo a <a href="mailto:asistencial.dr.ariza@gmail.com">asistencial.dr.ariza@gmail.com</a>. Se firma una sola vez al inicio del tratamiento; la versión de teleconsulta se agrega cuando la atención es por videollamada.</p></div>
+
+<div class="tabs"><button class="on" data-t="general">Tratamiento psiquiátrico y psicoterapéutico</button><button data-t="tele">Teleconsulta</button></div>
+
+<div class="doc" id="doc">
+  <div class="hd"><img src="recursos/logo.png" alt="" style="height:64px;display:block;margin:0 auto 10px"><div class="n">Dr. Afit Salvador Ariza Mendoza</div><div class="s">Médico Psiquiatra · Psicoanalista · M.N. 173581<br>Magíster en Neuropsicofarmacología Clínica · Médico de Planta, Hospital José T. Borda · Doctorando en Ciencias de la Salud<br>Consultorio de Psiquiatría y Psicoterapia · Av. Callao 1371, timbre 3A, CABA</div></div>
+
+  <h2 id="ttl">CONSENTIMIENTO INFORMADO PARA TRATAMIENTO PSIQUIÁTRICO Y PSICOTERAPÉUTICO</h2>
+
+  <p class="intro">Yo, <input class="inl" id="nom" aria-label="Apellido y nombre" autocomplete="name" placeholder="apellido y nombre" style="width:46%">, DNI/Pasaporte <input class="inl" id="dni" aria-label="DNI" inputmode="numeric" placeholder="número" style="width:22%">, nacido/a el <input class="inl" id="nac" aria-label="Fecha de nacimiento" type="date" style="width:22%">, declaro lo siguiente:</p>
+  <h3>Datos de contacto</h3>
+  <div class="f">
+    <div><label>Domicilio</label><input id="dom" aria-label="Domicilio" autocomplete="street-address"></div>
+    <div><label>Correo electrónico</label><input id="mail"></div>
+    <div><label>Teléfono</label><input id="tel"></div>
+    <div><label>Cobertura (si corresponde)</label><input id="cob"></div>
+    <div><label>Persona de referencia (nombre, vínculo, teléfono)</label><input id="ref"></div>
+  </div>
+
+  <div id="t-general">
+  <h3>1. Naturaleza del tratamiento</h3>
+  <p>Declaro que el Dr. Afit Salvador Ariza Mendoza me ha informado, en lenguaje claro y comprensible, que la atención propuesta consiste en evaluación psiquiátrica, diagnóstico y tratamiento, que puede incluir psicoterapia, indicación de psicofármacos, solicitud de estudios complementarios e interconsultas con otros profesionales, conforme a mi situación clínica.</p>
+  <h3>2. Información recibida</h3>
+  <p>He sido informado/a sobre: (a) mi diagnóstico presuntivo y los procedimientos propuestos; (b) los beneficios esperados; (c) los riesgos, molestias y efectos adversos previsibles de la medicación, así como la necesidad de controles clínicos y de laboratorio cuando el tratamiento lo requiera; (d) los procedimientos alternativos y sus riesgos y beneficios; (e) las consecuencias previsibles de no realizar el tratamiento; (f) mi derecho a revocar este consentimiento en cualquier momento, sin que ello afecte la calidad de la atención (Ley 26.529, art. 5; Decreto 1089/2012).</p>
+  <h3>3. Medicación</h3>
+  <p>Comprendo que la medicación psiquiátrica debe tomarse según la indicación, que no debe suspenderse ni modificarse sin consulta, que su combinación con alcohol u otras sustancias puede ser peligrosa, y que debo informar cualquier efecto adverso, embarazo, lactancia o cambio en otros tratamientos. Las recetas se emiten únicamente en el marco de la consulta.</p>
+  <h3>4. Psicoterapia</h3>
+  <p>Comprendo que la psicoterapia es un proceso que requiere continuidad y participación activa, con frecuencia y duración acordadas, y que durante su curso pueden surgir emociones intensas como parte del trabajo terapéutico.</p>
+  <h3>5. Confidencialidad</h3>
+  <p>La información que brinde es confidencial y está protegida por el secreto profesional (Ley 26.529, art. 2 inc. d; Ley 25.326 de Protección de Datos Personales; Código Penal art. 156). Solo podrá ser revelada con mi autorización escrita o en los supuestos previstos por la ley, en particular ante riesgo cierto e inminente para mí o para terceros (Ley 26.657, art. 20), requerimiento judicial o deber legal de denuncia.</p>
+  <h3>6. Historia clínica</h3>
+  <p>Se llevará historia clínica en soporte digital conforme a la Ley 26.529 (arts. 12 a 21). Tengo derecho a acceder a ella y a solicitar copia.</p>
+  <h3>7. Encuadre y honorarios</h3>
+  <p>Las consultas duran el tiempo informado para cada modalidad; los honorarios se informan al reservar y se abonan antes de la consulta. Los cambios y cancelaciones se realizan con 24 horas de anticipación; pasado ese plazo el turno se considera tomado. Ningún canal de comunicación (correo, WhatsApp, teléfono) reemplaza la consulta. El consultorio no es un dispositivo de urgencia: ante una urgencia debo comunicarme con el SAME (107) o concurrir a la guardia más cercana.</p>
+  <h3>8. Declaración</h3>
+  <p>He leído este documento, he podido formular preguntas y han sido respondidas. Comprendo la información recibida y, en ejercicio de mi autonomía (Ley 26.529, art. 2 inc. e; Ley 26.657, arts. 7 y 10; Código Civil y Comercial, art. 59), presto mi consentimiento libre y voluntario para el tratamiento propuesto.</p>
+  <div class="chk"><input type="checkbox" id="ok1"><label for="ok1">He leído y comprendido el presente consentimiento informado y acepto sus términos.</label></div>
+  <div class="chk"><input type="checkbox" id="ok2"><label for="ok2">Autorizo que la comunicación administrativa (turnos, recordatorios, documentación) se realice a los datos de contacto consignados.</label></div>
+  </div>
+
+  <div id="t-tele" class="hidden">
+  <h3>1. Objeto</h3>
+  <p>Declaro que he sido informado/a de que la atención se realizará, total o parcialmente, por teleconsulta (videollamada en tiempo real) a través de la plataforma Meducar, en el marco de la Ley 27.553 de recetas electrónicas y teleasistencia en salud, la Resolución 21/2019 del Ministerio de Salud de la Nación y la Ley 26.529 de derechos del paciente.</p>
+  <h3>2. Características y alcances</h3>
+  <p>Comprendo que la teleconsulta permite entrevista, evaluación clínica, diagnóstico, indicación y seguimiento de tratamiento, y emisión de recetas electrónicas; que no sustituye el examen físico cuando este es necesario, y que el profesional puede indicar una evaluación presencial o la derivación a un servicio de urgencia si lo considera clínicamente necesario.</p>
+  <h3>3. Riesgos y limitaciones</h3>
+  <p>He sido informado/a de que pueden existir interrupciones o fallas técnicas de conexión, y de que la calidad de la imagen y del sonido puede limitar la evaluación. En caso de interrupción, la consulta se retomará por el mismo medio o se reprogramará. La teleconsulta no es un medio apto para situaciones de urgencia: ante riesgo para mi vida o integridad, o la de terceros, debo comunicarme con el SAME (107), el 911 o concurrir a la guardia más cercana.</p>
+  <h3>4. Condiciones de la consulta</h3>
+  <p>Me comprometo a realizar la consulta desde un lugar privado, en territorio de la República Argentina salvo acuerdo expreso, con documento de identidad disponible, sin la presencia de terceros no informados al profesional, y a no grabar ni difundir la sesión. El profesional tampoco grabará la consulta sin mi autorización expresa.</p>
+  <h3>5. Confidencialidad y datos</h3>
+  <p>La información intercambiada está protegida por el secreto profesional y por la Ley 25.326 de Protección de Datos Personales. La plataforma utiliza canales cifrados; los registros clínicos se incorporan a mi historia clínica digital conforme a la Ley 26.529. Acepto que las comunicaciones administrativas y el enlace de videollamada se envíen al correo electrónico consignado.</p>
+  <h3>6. Identificación</h3>
+  <p>Comprendo que al inicio de la teleconsulta el profesional podrá solicitarme la exhibición de mi documento de identidad, y que yo puedo verificar la identidad y matrícula del profesional (M.N. 173581, Ministerio de Salud de la Nación).</p>
+  <h3>7. Honorarios y encuadre</h3>
+  <p>Los honorarios se informan al reservar y se abonan antes de la consulta por transferencia, con envío del comprobante; de lo contrario el turno se considera cancelado. Los cambios y cancelaciones se realizan con 24 horas de anticipación.</p>
+  <h3>8. Declaración</h3>
+  <p>He leído este documento, he podido formular preguntas y han sido respondidas. Comprendo la información recibida y presto mi consentimiento libre, informado y voluntario para la atención por teleconsulta, que puedo revocar en cualquier momento.</p>
+  <div class="chk"><input type="checkbox" id="ok3"><label for="ok3">He leído y comprendido el consentimiento informado para teleconsulta y acepto sus términos.</label></div>
+  </div>
+
+  <div class="f" style="margin-top:22px"><div><label>Lugar</label><input id="lug" value="Ciudad Autónoma de Buenos Aires"></div><div><label>Fecha</label><input id="fec" type="date"></div></div>
+
+  <div class="sig">
+    <div><div class="pad"><canvas id="pad"></canvas><button class="cl" id="clr">Borrar</button></div><div class="cap">Firma y aclaración del paciente</div></div>
+    <div><div class="pad" style="border-color:var(--line);display:flex;align-items:center;justify-content:center"><img src="recursos/firma.png" alt="Firma Dr. Ariza" style="max-height:130px;max-width:90%"></div><div class="cap">Firma y sello del profesional</div></div>
+  </div>
+  <div class="stamp hidden" id="stamp"></div>
+  <div class="legal">Documento otorgado conforme a la Ley 26.529 (Derechos del Paciente, Historia Clínica y Consentimiento Informado), su Decreto reglamentario 1089/2012, la Ley 26.657 (Salud Mental), la Ley 25.326 (Protección de Datos Personales), la Ley 27.553 (Teleasistencia) y el art. 59 del Código Civil y Comercial de la Nación. Se extiende en un ejemplar digital; el paciente recibe copia.</div>
+</div>
+
+<div class="acts"><button class="btn solid" id="acepto" style="font-size:12px;padding:16px 34px">Acepto y firmo</button><button class="btn hidden" id="pdf">Descargar PDF</button><a class="btn" href="mailto:asistencial.dr.ariza@gmail.com?subject=Consentimiento%20informado%20firmado&body=Adjunto%20el%20consentimiento%20informado%20firmado.%0ANombre%3A%0ADNI%3A">Enviar por correo</a></div>
+<p class="noprint" style="color:var(--mid);font-size:16px;margin-top:18px">El formulario funciona en su navegador y los datos no se almacenan en ningún servidor: el PDF se genera en su propio dispositivo. No hace falta imprimir ni escanear nada; basta con descargar el PDF y enviarlo por correo.</p>
+</div>
+
+</main>
+<footer>Dr. Afit Salvador Ariza Mendoza · Médico Psiquiatra · Psicoanalista · M.N. 173581<br>Magíster en Neuropsicofarmacología Clínica · Médico de Planta, Hospital José T. Borda · Doctorando en Ciencias de la Salud<br>Consultorio de Psiquiatría y Psicoterapia · Recoleta, Buenos Aires</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+const bg=document.querySelector('.burger'),mn=document.getElementById('menu');if(bg){bg.onclick=()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)}}
+// tabs
+const tabs=document.querySelectorAll('.tabs button');
+tabs.forEach(b=>b.onclick=()=>{tabs.forEach(x=>x.classList.remove('on'));b.classList.add('on');const t=b.dataset.t;document.getElementById('t-general').classList.toggle('hidden',t!=='general');document.getElementById('t-tele').classList.toggle('hidden',t!=='tele');document.getElementById('ttl').textContent=t==='general'?'CONSENTIMIENTO INFORMADO PARA TRATAMIENTO PSIQUIÁTRICO Y PSICOTERAPÉUTICO':'CONSENTIMIENTO INFORMADO PARA ATENCIÓN POR TELECONSULTA';});
+// date default
+document.getElementById('fec').valueAsDate=new Date();
+// signature pad
+const c=document.getElementById('pad'),ctx=c.getContext('2d');let drawing=false,dirty=false;
+function size(){const r=c.getBoundingClientRect();const img=ctx.getImageData(0,0,c.width||1,c.height||1);c.width=r.width*2;c.height=r.height*2;ctx.scale(2,2);ctx.lineWidth=1.8;ctx.lineCap='round';ctx.strokeStyle='#15171c';}
+size();window.addEventListener('resize',size);
+const pos=e=>{const r=c.getBoundingClientRect();const p=e.touches?e.touches[0]:e;return[p.clientX-r.left,p.clientY-r.top]};
+const st=e=>{drawing=true;dirty=true;const[x,y]=pos(e);ctx.beginPath();ctx.moveTo(x,y);e.preventDefault()};
+const mv=e=>{if(!drawing)return;const[x,y]=pos(e);ctx.lineTo(x,y);ctx.stroke();e.preventDefault()};
+const en=()=>{drawing=false};
+c.addEventListener('mousedown',st);c.addEventListener('mousemove',mv);window.addEventListener('mouseup',en);
+c.addEventListener('touchstart',st,{passive:false});c.addEventListener('touchmove',mv,{passive:false});c.addEventListener('touchend',en);
+document.getElementById('clr').onclick=()=>{ctx.clearRect(0,0,c.width,c.height);dirty=false};
+// validation
+function check(soft){const g=!document.getElementById('t-general').classList.contains('hidden');const ok=g?document.getElementById('ok1').checked:document.getElementById('ok3').checked;const n=document.getElementById('nom').value.trim(),d=document.getElementById('dni').value.trim();if(!n||!d){alert('Complete apellido y nombre y DNI.');return false}if(!ok){alert('Marque la casilla de conformidad.');return false}if(!dirty&&!soft){alert('Falta la firma.');return false}if(!dirty&&soft&&!confirm('No dibujó su firma. ¿Desea aceptar mediante clic, con registro de fecha y hora?'))return false;return true}
+// inputs -> text for export
+function freeze(){document.querySelectorAll('#doc input:not([type=checkbox])').forEach(i=>{i.setAttribute('value',i.value)});}
+document.getElementById('acepto').onclick=()=>{if(!check(true))return;freeze();const d=new Date();const g=!document.getElementById('t-general').classList.contains('hidden');
+const st=document.getElementById('stamp');st.classList.remove('hidden');st.textContent=`ACEPTADO ELECTRÓNICAMENTE · ${d.toLocaleDateString('es-AR')} ${d.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'})} · ${g?'Consentimiento para tratamiento':'Consentimiento para teleconsulta'} · Paciente: ${document.getElementById('nom').value.trim()} · DNI ${document.getElementById('dni').value.trim()}${dirty?' · Firma manuscrita incorporada':' · Aceptación mediante clic (Ley 25.506, art. 5 — firma electrónica)'}`;
+document.getElementById('doc').classList.add('locked');document.querySelectorAll('#doc input[type=checkbox]').forEach(c=>c.disabled=true);
+document.getElementById('acepto').classList.add('hidden');document.getElementById('pdf').classList.remove('hidden');document.getElementById('pdf').classList.add('solid');
+document.getElementById('pdf').scrollIntoView({behavior:'smooth',block:'center'});};
+
+document.getElementById('pdf').onclick=async()=>{const b=document.getElementById('pdf');b.textContent='Generando…';const el=document.getElementById('doc');el.querySelector('.cl').style.visibility='hidden';
+const canvas=await html2canvas(el,{scale:2,backgroundColor:'#ffffff',useCORS:true});el.querySelector('.cl').style.visibility='';
+const {jsPDF}=window.jspdf;const pdf=new jsPDF('p','mm','a4');const W=210,M=12;const w=W-2*M;const h=canvas.height*w/canvas.width;const pageH=297-2*M;let y=0;const img=canvas.toDataURL('image/jpeg',0.92);
+let remaining=h;let page=0;while(remaining>0){if(page>0)pdf.addPage();pdf.addImage(img,'JPEG',M,M-page*pageH,w,h);remaining-=pageH;page++;}
+const n=document.getElementById('nom').value.trim().replace(/\s+/g,'_');const g=!document.getElementById('t-general').classList.contains('hidden');
+pdf.save(`Consentimiento_${g?'Tratamiento':'Teleconsulta'}_${n}_${document.getElementById('fec').value}.pdf`);b.textContent='Exportar PDF';};
+</script>
+</body></html>
